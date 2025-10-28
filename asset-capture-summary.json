@@ -1,0 +1,153 @@
+{
+  "pageInfo": {
+    "title": "‎Gemini - 📖 L'Aventure de Pipkin et Bao",
+    "hasImages": 37,
+    "hasAudio": 0,
+    "hasVideo": 0,
+    "hasCanvas": 0,
+    "buttons": [
+      "1 / 12",
+      "Pause",
+      "Start over",
+      "Start over",
+      "Create a storybook"
+    ],
+    "imagesSrc": [
+      {
+        "src": "https://lh3.googleusercontent.com/gg/AIJ2gl-VZhfQWAHkGgLdvwEVp5NfUI94IpgxO9QF_OTQShCTMAbJsw8wHegcho4",
+        "isDataUri": false,
+        "isBlob": false,
+        "isHttp": true
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/gg/AIJ2gl_JE6mnvytHpODA8ep7U54pq_Oclzylq8IflFF5gVF06i6jS4mHf9XIm-O",
+        "isDataUri": false,
+        "isBlob": false,
+        "isHttp": true
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/gg/AIJ2gl_JE6mnvytHpODA8ep7U54pq_Oclzylq8IflFF5gVF06i6jS4mHf9XIm-O",
+        "isDataUri": false,
+        "isBlob": false,
+        "isHttp": true
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/gg/AIJ2gl-VZhfQWAHkGgLdvwEVp5NfUI94IpgxO9QF_OTQShCTMAbJsw8wHegcho4",
+        "isDataUri": false,
+        "isBlob": false,
+        "isHttp": true
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/gg/AIJ2gl-OiEIcF5Vs6OrYIo7dDg0OY3erPe0S3uoUOF39yq9Wd1FfZ191PdzLEvn",
+        "isDataUri": false,
+        "isBlob": false,
+        "isHttp": true
+      }
+    ]
+  },
+  "capturedAssets": [
+    {
+      "url": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+      "type": "image/png",
+      "size": 61823,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AADxRklEQVR4AezBgQAAAACAoP2pF6kCAAAAAAAAAAAAAAAAAAAAAAAA..."
+    },
+    {
+      "url": "https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg",
+      "type": "image/svg+xml",
+      "size": 27794,
+      "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5..."
+    },
+    {
+      "url": "https://www.gstatic.com/lamda/images/storybook/page_texture_771d37929812a16ff91fb.webp",
+      "type": "image/webp",
+      "size": 75382,
+      "data": "UklGRm4mAQBXRUJQVlA4WAoAAAAQAAAArgQABgcAQUxQSHAAAAABD/DA/4iIQCYMobnoGngX0f8M//nPf/7zn//85z//+c9//vOf..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl9N2mHOMtEnyEo5xMsV3QkiZ2tmhfUHhHR1aeBlbihfDfzOjkgoPfemXbMRsp4aVg5GIfUVuVoeeZ5b2v-5H0oOmm8yFtLqKo09FyWuQg-4ynK8OWoAjkpdPjYgAiqhgclKGYi-rKmUVb_TlESx2-iWldfljvufbKbZDJObi6HsvqPoAxI=s0",
+      "type": "image/png",
+      "size": 1082359,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAcsnpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl-Su8GXQVvG29kin5xahyFyJcj7FVerjsOle6__BIkwMqWPRzySROUQbtu9gV9OXeDwi3tZ5l_O54c9CiwK983MSdb67M2IH_G3yTWWx00Qt69XLSgvkm5EWizba8SH5P-yvJyh9kwOAjuzCG_33Zi_lz83YjSdxYwffzj1VPGTotfEKLAD=s0",
+      "type": "image/png",
+      "size": 1260097,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAcHXpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl9j03gcaF0rjiDLieM3HfbtOJMg7qXFDs-_bsKi6PtbXddrMggxZFCPSM1nRIBZGAP71r1w31bxgemIaI3Jt3QyKd2d-A3m2LjQqCvrhi-Bte_EmwKOFGwMtCMzT-3c5nvtQCVOlsdu5YnaZHyFMrYvCVEqjIXim0Gcq1R5vtvBAw4rJoSh=s0",
+      "type": "image/png",
+      "size": 1262867,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAit3pUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl9zMws9TMSJTi_7jlnC-TPDbNbtwLAb0keIaLgVrNCt-hX58MKvID-VR9x8jbniXt4Gp7uMpEnVH9t_RPL5Rlmq3FkOAE295dbw-g8r7qm5ZNAd65NUvI2w8FKGlc9NyB-VaAnnOR2AgeGq5BcBsD36g4jDKyC-YPuQQneQMICViMZ_WK0=s0",
+      "type": "image/png",
+      "size": 1257783,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAj/npUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl_sXB44dYJLyicPekLuLC6mfr6wN-9dS0cG63PreomOotQs2MkTrh6rRtcCakZsJuZl2umfsTnu4s7Q0dBfs3TiPIaRbb_rBTwUmGhRwYuxiql2WBAySyvMJXY63VtUpdTkkpe1j6Qy39DzKVFzDRPHYPaGMQvdNcM5js7x4lf4bee_Yx4=s0",
+      "type": "image/png",
+      "size": 1254828,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAeWHpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl-VZhfQWAHkGgLdvwEVp5NfUI94IpgxO9QF_OTQShCTMAbJsw8wHegcho46EIfX14dsV48R-65-KJMCR8b2b-QYqmpaD9GCARl0Scj08JabEVfSo4HONSQGZA9qJeY0cgVz4qN_NhYxfNIpRbVYlYTV_Af87q7TcyL2gV5F4X_6Mq-Ules=s0",
+      "type": "image/png",
+      "size": 1334761,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAhAXpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl-DHF5DK4kOOe6ijYQwNOvVGcwSaENdc3zQ7lWLDVXfFfdQEb5tlO5vKdX0GFSj5jVhU94v6GQwgOL6BLspLoNHgEnGEe2QyW2hn1-qZ9cOXWUUiku5E7wgdJQjuXVuW6AI1UoNhtwYLgxGuUBRoQouhUN30sK5T10jO4g-xmNgLFKb1Hlx=s0",
+      "type": "image/png",
+      "size": 1326021,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAiinpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl8P3mZmXQUV4rbBOhwfvDPQ6gMp1Mf3QjuF1LPY31UfjSNr4nuYcUA89K9KBf-G0Q90IUXLg53pT5P00ckXeh9-HyepcLGlx7Ux34GMlIKsZXz5pWuftyO25KiezKP7QyiJp-tBf7I21MNOrsnF5DtRRY9sROBY_B2PptX6BDqX3SfgcQM=s0",
+      "type": "image/png",
+      "size": 1339422,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAfd3pUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl8AIM64vU3rLfK3tuSUwgr3GL72vFGXSyIUg9I4wCXgtUBEY9P46WC1sn7X-EKjqQ5cx_u3LVMNf-wCv6y8X4uUWi5bbAIogBNGHeodoarIAbHO3Z9r7UvZXlc0X5DX2nRENwuU1uhqJznHSOfpIB3YbtupudD3nRFrdGY_y4W8HNRbO6A=s0",
+      "type": "image/png",
+      "size": 1296954,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAgDnpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl-X5MzJzR4jkC0NAZzdtNrqM_R8L3TIeJ1xp3Eweqykh1ALynMyiDI5F_mfZwi7ZgYs4OHJ0Ym7Tt8PUbgkeNL9xtXcFvwNIwFQdjfEtf-R8XP7njuqlYImc1knREcB22SxKr_VXNBjCmYT-F7A884UWzqT_2-aEU4T7OdMMIrROt1llMDL=s0",
+      "type": "image/png",
+      "size": 1313702,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAfL3pUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl-OiEIcF5Vs6OrYIo7dDg0OY3erPe0S3uoUOF39yq9Wd1FfZ191PdzLEvnmqzVmKn8GVliHUgBaYjG7Z_y4P4988BaECJ5YynHUP7REPk1JiHYLaLQEhJBXdgTwbO6fk0O_cDmaM970NzwAIX_-hV9PsSoGyNGLn6Hi_kUmtXSnxPwdRfTI=s0",
+      "type": "image/png",
+      "size": 1400309,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAhe3pUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl9toQS36G08r3i3ibQaq4unF6r3meoPuagr0mHVkAnWmRI9Y3LgAU1JlXeYoMJ1HjL3-dUZZvULP0r2leKaGNcdis5L6uAWxwkuyVrl2NOGzvBUqt4VGhbeeMRxU_DsSs9WNmyT8DLe-vkqNjo9LhgjFLEF_ZamQrid7zHi3Dul-V7U8V-O=s0",
+      "type": "image/png",
+      "size": 1418614,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAkCXpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gg/AIJ2gl_JE6mnvytHpODA8ep7U54pq_Oclzylq8IflFF5gVF06i6jS4mHf9XIm-Oj_wd5v_qdLPUK__fdRMs-j0FQGyERephf6PR291fR2u90XhcaF0ZNFmfxHdZPdmUn-X9GGbmsuVyRm9HPDXEHiXYUcMgvw2yyhn1RMAswE3cuO54YsubYoCoK=s0",
+      "type": "image/png",
+      "size": 1511737,
+      "data": "iVBORw0KGgoAAAANSUhEUgAAA4AAAAUACAIAAACZNqviAAAAA3NCSVQICAjb4U/gAAAjbHpUWHRSYXcgcHJvZmlsZSB0eXBlIEFQ..."
+    },
+    {
+      "url": "blob:https://gemini.google.com/2a1c7644-faa1-48d8-96a5-6a971bf5f660",
+      "type": "audio/ogg",
+      "size": 38700,
+      "data": "T2dnUwACAAAAAAAAAAAAAAAAAAAAAENewaEBE09wdXNIZWFkAQE4AcBdAAAAAABPZ2dTAAAAAAAAAAAAAAAAAAABAAAASsI48gEr..."
+    }
+  ],
+  "totalCaptured": 17
+}
